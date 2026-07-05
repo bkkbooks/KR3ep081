@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep081_000.yaml, hash: 'sha256:18893c6460ca00e185c2313d81e224d52bbf3a3fe106abd8157807748c290863'}
+  - {seq: 0, filename: KR3ep081_000.yaml, hash: 'sha256:e1f23dd4145e42e480879bc37d62dd5efab633006dcdb0c6d29a7aab349fdc55'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep081_000.markers.yaml, hash: 'sha256:f226a8b2ae849fd98a001f6d3b10cb7f8f5f3bf5efc1d40b2729bffc44c1cf11'}
+  - {seq: 0, role: markers, filename: assets/KR3ep081_000.markers.yaml, hash: 'sha256:0da614fe33f89db3445d33c0101c5173080e5c110e39e0e77d41ecc708234787'}
 table_of_contents:
 - ref:
     seq: 0
@@ -40,7 +40,4 @@ table_of_contents:
   label: 里中醫案
   type: section
   level: 1
-hash: sha256:ef66763f64fc46b05dd43865dc398f2d8838167a571a9ca11d31066267fbc06c
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:10480452d32f4284fa7d96fba188c65661aaa6ff463092bbd9c59cfb3a4e0ca8
