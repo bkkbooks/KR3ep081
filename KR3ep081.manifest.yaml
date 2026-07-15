@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ep081/v1
 canonical_location: https://kanripo.org/bkk/KR3ep081/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 里中醫案
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ep081_000.yaml, hash: 'sha256:e1f23dd4145e42e480879bc37d62dd5efab633006dcdb0c6d29a7aab349fdc55'}
+  - {seq: 0, filename: KR3ep081_000.yaml, hash: 'sha256:90ce85c53d650171317273de508261d55a0740349562c42c01ae334a24bc7f48'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ep081_000.markers.yaml, hash: 'sha256:0da614fe33f89db3445d33c0101c5173080e5c110e39e0e77d41ecc708234787'}
+  - {seq: 0, role: markers, filename: assets/KR3ep081_000.markers.yaml, hash: 'sha256:b38ac5f0de48bf03050f7945362e3845d3684728e0968b54a25a9f987a00ec02'}
 table_of_contents:
 - ref:
     seq: 0
@@ -40,4 +40,7 @@ table_of_contents:
   label: 里中醫案
   type: section
   level: 1
-hash: sha256:10480452d32f4284fa7d96fba188c65661aaa6ff463092bbd9c59cfb3a4e0ca8
+hash: sha256:6fadebeceb05ca1786e938d4b5503760c5efa5b3851c2180eb96881b8294fff8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
